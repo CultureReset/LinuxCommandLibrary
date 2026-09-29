@@ -1,3 +1,5 @@
+> **Not part of Ghost.** This is a copy of the Linux Command Library app and web site, kept for reference. It is not installed on a Ghost box.
+
 ## Linux Command Library (Android+iOS+Desktop GUI and CLI+Web)
 
 ![Icon](https://raw.githubusercontent.com/SimonSchubert/LinuxCommandLibrary/master/art/web_hi_res_144.png)
