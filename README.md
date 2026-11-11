@@ -1,3 +1,14 @@
+> **CultureReset fork of [SimonSchubert/LinuxCommandLibrary](https://github.com/SimonSchubert/LinuxCommandLibrary).** 2M+ app downloads, 500k+ monthly website visitors, Linux basics, tips and formatted man pages.
+>
+> - **Why it is here:** Saved for reference.
+> - **Does anything run from it:** No.
+> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
+> - **License:** Apache-2.0, from upstream. For updates and issues, use [upstream](https://github.com/SimonSchubert/LinuxCommandLibrary).
+>
+> The upstream README follows unchanged.
+
+---
+
 ## Linux Command Library (Android+iOS+Desktop GUI and CLI+Web)
 
 ![Icon](https://raw.githubusercontent.com/SimonSchubert/LinuxCommandLibrary/master/art/web_hi_res_144.png)
